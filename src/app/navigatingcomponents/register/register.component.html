@@ -1,0 +1,9 @@
+<form [formGroup]="formgroup" (onSubmit)="onsumbit()">
+    <input type="text" placeholder="enter product ID" formControlName="productid">
+    <input type="text" placeholder="enter product name" formControlName="productname">
+    <input type="text" placeholder="enter product address" formControlName="productaddress">
+    <input type="text" placeholder="enter product price" formControlName="productprice"  >   
+    <input type="text" placeholder="enter product rating" formControlName="producturating">
+    <button type="submit" [disabled]="formgroup.invalid">submit</button>
+    
+</form>
